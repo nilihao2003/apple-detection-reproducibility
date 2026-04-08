@@ -1,0 +1,7 @@
+path: /home/zhaonannan/apple_orchard_project/data/processed/detection_yolo
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: apple

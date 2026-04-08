@@ -1,0 +1,3 @@
+Data Availability Statement
+
+The original data used in this study are publicly available from the MinneApple dataset. The processed split lists, configuration files, and figure-generation scripts used in this study are included in the reproducibility package prepared for manuscript submission. Additional materials related to the processed data organization may be made publicly available upon acceptance of the manuscript or can be provided by the corresponding author upon reasonable request.

@@ -1,0 +1,9 @@
+License Note
+
+This repository contains modified source files derived from the Ultralytics project.
+The corresponding derived files under `code/ultralytics_patch/` should be treated in accordance with the original Ultralytics AGPL-3.0 license terms.
+
+Other manuscript-supporting files in this repository, such as configuration files, split lists, figure scripts, statements, and documentation, are provided for reproducibility support in connection with the associated manuscript.
+
+Please check the original Ultralytics project and license for details:
+https://github.com/ultralytics/ultralytics
